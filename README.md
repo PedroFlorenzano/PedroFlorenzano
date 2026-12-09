@@ -1,23 +1,41 @@
-<h1 align="center">Hi 👋, I'm PEDRO HENRIQUE DAMASO FLORENZANO GONÇALVES</h1>
-<h3 align="center">A passionate developer from Brazil</h3>
+# Hi, I'm Pedro Florenzano 👋
 
-📫 How to reach me **pedroflorezano.dev@gmail.com**
+**SAP Business One Developer | .NET Developer | ERP Integration Developer**
+Sorocaba, Brazil
 
-:computer: I'm Developer!
+I build SAP Business One add-ons and integrations in C#/.NET, from requirements and architecture to coding and testing. My work covers sales, invoicing, inventory, and finance workflows, using the DI API, UI API, and Service Layer.
 
-:books: I’m currently learning everything from back-end.
+## Tech stack
 
-:outbox_tray: 2023 Goals: learn more about C#.
+- **SAP Business One:** SDK (DI API, UI API / SAPbouiCOM), Service Layer, add-ons, UDFs/UDTs, Web Client extensions
+- **Backend:** C#, .NET, ASP.NET Core, REST APIs, MVC, CQRS, SOLID, dependency injection, design patterns
+- **Databases:** SQL Server, SAP HANA, T-SQL, stored procedures, Crystal Reports
+- **Testing & tools:** MSTest, xUnit, Git, Azure DevOps, Postman, Swagger, Jira
+- **Frontend:** React, JavaScript, HTML, CSS
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/pedro-h-damaso-florenzano-978b17195/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/pedro-h-damaso-florenzano-978b17195/" height="30" width="40" /></a>
-<a href="https://www.instagram.com/ph_damaso/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/ph_damaso/" height="30" width="40" /></a>
-</p>
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP_Business_One-0FAAFF?style=flat&logo=sap&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"></a><a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
+## Highlights
 
-<p align="center">
-  <img width="600" height="200" src="https://user-images.githubusercontent.com/89752080/134083530-a6228976-93c6-48f6-a706-c27fe1d0743d.gif">
-</p>
+- Sole developer on an automated SAP Business One workflow now in production. It generates 10 linked documents per operation, including incoming and outgoing fiscal invoices and inventory transfers, and has created about 300 documents so far.
+- Built SAP Business One add-ons with custom XML screens (SAPbouiCOM) and ASP.NET Core APIs using CQRS.
+- Contributed to SAP ERP API, fiscal-system, and EDI integration projects.
+
+## Certifications
+
+- Developing Extensions for SAP Business One and the Web Client (SAP, 2025)
+- SAP Business One Academy v10 (124 hours, 2022)
+
+## About this profile
+
+Most of my professional work lives in private client repositories. The public repositories here are personal and study projects.
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/pedro-h-damaso-florenzano](https://www.linkedin.com/in/pedro-h-damaso-florenzano/)
+- Email: [pedroflorenzano.dev@gmail.com](mailto:pedroflorenzano.dev@gmail.com)
